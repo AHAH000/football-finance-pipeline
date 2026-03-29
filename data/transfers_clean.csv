@@ -1,0 +1,101 @@
+name,position,from_club,to_club,transfer_type,market_value,transfer_date,on_loan,sentiment_score,sentiment_label
+Felipe Guimarães,Unknown,Coritiba,Atletico GO,on loan,30000.0,2026-03-28,True,0.0,neutral
+James Ampofo,ST,Strømsgodset,Start,on loan,479879.0,2026-03-28,True,0.0,neutral
+Matheus,GK,Tombense Futebol Clube,Chapecoense AF,on loan,100000.0,2026-03-28,True,0.0,neutral
+Renê,Unknown,Portuguesa,Vitoria,on loan,300000.0,2026-03-28,True,0.0,neutral
+Pedro Perotti,ST,Chapecoense AF,Sport Recife,contract,650000.0,2026-03-28,False,0.0,neutral
+Jhonny,RB,Fluminense,America MG,on loan,130000.0,2026-03-28,True,0.0,neutral
+David Braga,AM,Athletic Club,Remo,contract,100000.0,2026-03-28,False,0.0,neutral
+Mayk,LB,Gremio,Remo,contract,398209.0,2026-03-28,False,0.0,neutral
+Sávio,LB,Remo,Free agent,contract,230000.0,2026-03-28,False,0.4,positive
+Léo Vieira,GK,Chapecoense AF,Bahia,contract,150000.0,2026-03-28,False,0.0,neutral
+Gustavo Alves,LW,Internacional,Ceara,on loan,5637993.0,2026-03-28,True,0.0,neutral
+Sigurd Prestmo,Unknown,Tromsø,Moss,on loan,618499.0,2026-03-28,True,0.0,neutral
+Sean McHale,CB,St. Patrick's Athletic,Sligo Rovers,on loan,89610.0,2026-03-28,True,0.0,neutral
+Klaus,CB,Remo,Operario Ferroviario,contract,750000.0,2026-03-28,False,0.0,neutral
+Samuel Safaei,Unknown,Dundalk,Harland &amp; Wolff Welders F.C.,on loan,15000.0,2026-03-28,True,0.0,neutral
+Kevin Ramírez,LW,Atletico GO,Chapecoense AF,on loan,299425.0,2026-03-28,True,0.0,neutral
+Samuel Obinaiia,Unknown,Metalist Kharkiv,Jablonec,on loan,300983.0,2026-03-28,True,0.0,neutral
+Felipe Guimarães,Unknown,Coritiba,Atletico GO,on loan,30000.0,2026-03-28,True,0.0,neutral
+Pablo Ramírez,Unknown,Club Atletico Platense,9 de Julio Rafaela,contract,30000.0,2026-03-27,False,0.0,neutral
+Santiago Moreno,RW,Fluminense,Dallas,on loan,2781071.0,2026-03-27,True,0.0,neutral
+Marius Nordal,Unknown,Start,Åsane,on loan,336418.0,2026-03-27,True,0.0,neutral
+Abdelrahman Boudah,ST,Albirex Niigata,Västerås SK,on loan,986707.0,2026-03-27,True,0.0,neutral
+Severin Nioule,LW,Häcken,Varbergs BoIS FC,on loan,849283.0,2026-03-27,True,0.0,neutral
+Alejo Antilef,CM,All Boys,Alianza Atletico,contract,400000.0,2026-03-27,False,0.0,neutral
+Sergio Quiroga,CM,Sarmiento,Alianza Atletico,on loan,140705.0,2026-03-27,True,0.0,neutral
+Ephraim Yeboah,ST,Bristol City,Ashton United,on loan,730548.0,2026-03-27,True,0.0,neutral
+João Basso,CB,Santos FC,Cuiaba,contract,603225.0,2026-03-27,False,0.0,neutral
+Habraão,CB,Athletico Paranaense,Sport Recife,on loan,749776.0,2026-03-27,True,0.0,neutral
+Kerim Alajbegovic,LW,Salzburg,Leverkusen,contract,10343925.0,2026-03-27,False,0.0,neutral
+Rodrigo Duarte,RW,Vitoria de Guimaraes,Pacos de Ferreira,on loan,80000.0,2026-03-27,True,0.0,neutral
+Robert Geller,Unknown,Karlsruher SC,Homburg,contract,292529.0,2026-03-27,False,0.0,neutral
+Tori Riyon,RB,Orlando,Miami FC,contract,30000.0,2026-03-27,False,0.0,neutral
+Pablo Ramírez,Unknown,Club Atletico Platense,9 de Julio Rafaela,contract,30000.0,2026-03-27,False,0.0,neutral
+Elias Hagen,CM,Vålerenga,Aalesund,on loan,541313.0,2026-03-26,True,0.0,neutral
+Liiban Abdirahman Abadid,CB,Västerås SK,Nordic United FC,on loan,170000.0,2026-03-26,True,0.0,neutral
+Dominik Holec,GK,Banik Ostrava,Piast Gliwice,contract,215999.0,2026-03-26,False,0.0,neutral
+Oscar Sjöstrand,LW,Cambuur,Malmö FF,contract,1021425.0,2026-03-26,False,0.0,neutral
+Oskar Jarde,CM,Brommapojkarna,FC Stockholm,on loan,30000.0,2026-03-26,True,0.0,neutral
+Emmanuel Gono,Unknown,AIK,IK Oddevold,on loan,323932.0,2026-03-26,True,0.0,neutral
+Momoh Kamara,CM,Minnesota,Elfsborg,on loan,150000.0,2026-03-26,True,0.0,neutral
+Charlie Nildén,Unknown,Brommapojkarna,Sirius,contract,511130.0,2026-03-26,False,0.0,neutral
+Elias Hagen,CM,Vålerenga,Aalesund,on loan,541313.0,2026-03-26,True,0.0,neutral
+Rasmus Nåfors Dahlin,RB,IFK Göteborg,Ljungskile,on loan,70000.0,2026-03-25,True,0.0,neutral
+Mads Sande,RW,Brann,Kongsvinger,contract,232961.0,2026-03-25,False,0.0,neutral
+Jonathan Karlsson,Unknown,Hammarby,Västerås SK,on loan,420164.0,2026-03-25,True,0.0,neutral
+Joel Asoro,ST,Metz,Djurgården,on loan,905855.0,2026-03-25,True,0.0,neutral
+Renato Marques,ST,Mirassol,Coritiba,on loan,823588.0,2026-03-25,True,0.0,neutral
+Loïc Williams,CB,Granada,Colorado,contract,1116985.0,2026-03-25,False,0.0,neutral
+Peter Mangione,CM,Cincinnati,Brooklyn FC,contract,30000.0,2026-03-25,False,0.0,neutral
+Olly Thomas,ST,Bristol City,Dunfermline Athletic,on loan,120000.0,2026-03-25,True,0.0,neutral
+Oliver Bainbridge,LB,Sunderland,South Shields,on loan,75000.0,2026-03-25,True,0.0,neutral
+Noam Mucha,AM,FC Ashdod,Beitar Jerusalem,contract,380000.0,2026-03-25,False,0.0,neutral
+Noam Gissin,Unknown,Hapoel Petah Tikva,Bnei Yehuda Tel Aviv,contract,330896.0,2026-03-25,False,0.0,neutral
+Noa Godec,Unknown,NK Lokomotiva,Cibalia,on loan,45000.0,2026-03-25,True,0.0,neutral
+Vilmer Tyrén,Unknown,IFK Göteborg,Kalmar FF,contract,20000.0,2026-03-25,False,0.0,neutral
+Nicolás Montiel,ST,Ferro Carril Oeste,Everton CD,on loan,60000.0,2026-03-25,True,0.0,neutral
+Nicolás Letelier,Unknown,Universidad Catolica,Trasandino,on loan,231020.0,2026-03-25,True,0.0,neutral
+Wenderson Oliveira,CM,Elfsborg,Avai FC,on loan,917019.0,2026-03-25,True,0.0,neutral
+Isak Ssewankambo,CB,Brommapojkarna,Vancouver FC,contract,172835.0,2026-03-25,False,0.0,neutral
+Lukas Bergquist,LB,Östers IF,AIK,contract,333880.0,2026-03-25,False,0.0,neutral
+Wilmer Olofsson,Unknown,AIK,Moss,on loan,272899.0,2026-03-25,True,0.0,neutral
+Nick Pariano,CM,Philadelphia,Huntsville City,contract,70000.0,2026-03-25,False,0.0,neutral
+Matías Jiménez,Unknown,Palestino,Atlético Colina,on loan,15000.0,2026-03-25,True,0.0,neutral
+Ricardo Montenegro,CM,Inter Miami CF,Carolina Core,contract,30000.0,2026-03-25,False,0.0,neutral
+Renzo Sordi,Unknown,Estudiantes de Rio Cuarto,9 de Julio Rafaela,contract,20000.0,2026-03-25,False,0.0,neutral
+Ravid Abergel,Unknown,Beitar Jerusalem,Hapoel Ramat Gan,on loan,180000.0,2026-03-25,True,0.0,neutral
+Rasmus Nehrman,Unknown,Djurgården,Gefle,contract,0.0,2026-03-25,False,0.0,neutral
+Rasmus Nåfors Dahlin,RB,IFK Göteborg,Ljungskile,on loan,70000.0,2026-03-25,True,0.0,neutral
+Muhammad Yusuf Atiq,Unknown,Al-Jazira,United FC,on loan,15000.0,2026-03-24,True,0.0,neutral
+Kolbeinn Finnsson,LB,FC Utrecht,Vålerenga,contract,525432.0,2026-03-24,False,0.0,neutral
+Vitinho,RW,Dynamo Kyiv,Internacional,contract,3393213.0,2026-03-24,False,0.0,neutral
+Francesco Lo Celso,Unknown,Rosario Central,Estudiantes de Rio Cuarto,contract,379020.0,2026-03-24,False,0.0,neutral
+Mateo Martin,Unknown,Palestino,Colchagua,contract,15000.0,2026-03-24,False,0.0,neutral
+Marcos Vinicius,AM,Red Bull Bragantino,Torreense,contract,25000.0,2026-03-24,False,0.0,neutral
+Mark Fisher,CB,Toronto,Oakland Roots,contract,30000.0,2026-03-24,False,0.0,neutral
+Mario Galeano,ST,Gimnasia Mendoza,Los Andes,contract,150000.0,2026-03-24,False,0.0,neutral
+Muhammad Yusuf Atiq,Unknown,Al-Jazira,United FC,on loan,15000.0,2026-03-24,True,0.0,neutral
+Lúcio Velazco,Unknown,Belgrano,Boca Unidos,contract,20000.0,2026-03-23,False,0.0,neutral
+Matheus Alexandre,RB,Sport Recife,Remo,on loan,1142700.0,2026-03-23,True,0.0,neutral
+Luís Miguel,Unknown,Vitoria,Caxias,on loan,15000.0,2026-03-23,True,0.0,neutral
+Luis Guevara,Unknown,Cucuta,Cartagena,contract,130000.0,2026-03-23,False,0.0,neutral
+Luis Puente,Unknown,Pachuca,Atlante,contract,500000.0,2026-03-23,False,0.0,neutral
+Luis García,Unknown,Puebla,Dorados,contract,122812.0,2026-03-23,False,0.0,neutral
+Lúcio Velazco,Unknown,Belgrano,Boca Unidos,contract,20000.0,2026-03-23,False,0.0,neutral
+Samuel Vines,LB,Free agent,Houston,contract,805170.0,2026-03-22,False,0.4,positive
+Samuel Vines,LB,Free agent,Houston,contract,805170.0,2026-03-22,False,0.4,positive
+Máximo Mamani,Unknown,Velez Sarsfield,Always Ready,on loan,30000.0,2026-03-21,True,0.2,positive
+Máximo Mamani,Unknown,Velez Sarsfield,Always Ready,on loan,30000.0,2026-03-21,True,0.2,positive
+Max Wilson,Unknown,Preston,Chorley,on loan,30000.0,2026-03-20,True,0.0,neutral
+Månz Karlsson,Unknown,Örgryte,Torslanda IK,on loan,315275.0,2026-03-20,True,0.0,neutral
+Luke Skinner,Unknown,Bristol City,Bath City,on loan,50000.0,2026-03-20,True,0.0,neutral
+Oscar Pettersson,RW,Go Ahead Eagles,GAIS,contract,604802.0,2026-03-20,False,0.0,neutral
+Luís Oyama,DM,Botafogo RJ,Grêmio Novorizontino SP,contract,306095.0,2026-03-20,False,0.0,neutral
+Milton Vasconcelo,Unknown,Tigre,Flandria,contract,15000.0,2026-03-20,False,0.0,neutral
+Mikah Thomas,LB,Charlotte FC,Indy Eleven,on loan,100000.0,2026-03-20,True,0.0,neutral
+Miguel Acosta,GK,Argentinos Juniors,Ayacucho FC,contract,75000.0,2026-03-20,False,0.0,neutral
+Michell Rodríguez,Unknown,Monterrey,Jaibos,on loan,777111.0,2026-03-20,True,0.0,neutral
+Menzi Mazwi,DM,Birmingham,Queen of the South,on loan,50000.0,2026-03-20,True,0.0,neutral
+Max Wilson,Unknown,Preston,Chorley,on loan,30000.0,2026-03-20,True,0.0,neutral
+Uba Charles,RM,Lillestrøm,Aalesund,contract,542263.0,2026-03-19,False,0.0,neutral
